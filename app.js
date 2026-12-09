@@ -1,6 +1,6 @@
 // Configurá estos dos valores luego de crear tu proyecto en Supabase.
-const SUPABASE_URL = "PEGAR_URL_DEL_PROYECTO";
-const SUPABASE_ANON_KEY = "PEGAR_ANON_PUBLIC_KEY";
+const SUPABASE_URL = "https://rawywijmqiwnwylbgriu.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_jinR3OEbUEVg6zUaKV-Waw_Z_bBvNc9";
 const configured = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("PEGAR_") && !SUPABASE_ANON_KEY.includes("PEGAR_");
 const db = configured && window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 
